@@ -15,9 +15,9 @@ echo "今日 (YYMMDD): $TODAY_YYMMDD"
 echo "昨日 (MMDD): $YESTERDAY_MMDD"
 
 # S3 配置参数
-S3_ENDPOINT="https://cn-nb1.rains3.com"
+S3_ENDPOINT="https://cn-nb2.rains3.com"
 S3_BUCKET="xsmc"
-BASE_URL="https://xsmc.cn-nb1.rains3.com"
+BASE_URL="https://xsmc.cn-nb2.rains3.com"
 
 echo ":: Starting prepare()..." 
 
